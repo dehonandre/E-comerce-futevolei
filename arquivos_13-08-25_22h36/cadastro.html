@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - DEHON FOOTVOLLEY</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header header-cadastro">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.png" alt="DEHON FOOTVOLLEY Logo" class="logo-img">
+                </div>
+                
+                <div class="search-bar">
+                    <input type="text" placeholder="Pesquisar...">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav nav-cadastro">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html">INÍCIO</a></li>
+                <li><a href="quem-somos.html">QUEM SOMOS</a></li>
+                <li><a href="produto.html">PRODUTO</a></li>
+                <li><a href="contato.html">CONTATO</a></li>
+                <li><a href="cadastro.html" class="active">CADASTRO</a></li>
+                <li><a href="pedidos.html">PEDIDOS</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content-cadastro">
+        <div class="container">
+            <div class="registration-section">
+                <div class="registration-header">
+                    <h1>Criar Conta</h1>
+                    <p>Junte-se à comunidade DEHON FOOTVOLLEY</p>
+                </div>
+                
+                <form class="registration-form">
+                    <div class="form-grid">
+                        <div class="form-column">
+                            <div class="form-group">
+                                <label for="nome" class="form-label">NOME COMPLETO</label>
+                                <input type="text" id="nome" name="nome" class="form-input" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">EMAIL</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-column">
+                            <div class="form-group">
+                                <label for="telefone" class="form-label">TELEFONE DE CONTATO</label>
+                                <input type="tel" id="telefone" name="telefone" class="form-input" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="endereco" class="form-label">ENDEREÇO</label>
+                                <input type="text" id="endereco" name="endereco" class="form-input" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="password-section">
+                        <div class="form-group">
+                            <label for="senha" class="form-label">SENHA</label>
+                            <input type="password" id="senha" name="senha" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmar-senha" class="form-label">CONFIRME A SENHA</label>
+                            <input type="password" id="confirmar-senha" name="confirmar-senha" class="form-input" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="submit-btn">CRIAR CONTA</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+        </div>
+    </footer>
+</body>
+</html> 
